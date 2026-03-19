@@ -1,0 +1,33 @@
+# Coleta de dados
+snscrape==0.7.0.20230622
+praw==7.7.1
+tweepy==4.14.0
+
+# Processamento de dados
+pandas==2.2.0
+numpy==1.26.4
+
+# Pre-processamento de texto
+nltk==3.9.1
+spacy==3.7.4
+regex==2024.4.16
+emoji==2.10.1
+unidecode==1.3.8
+
+# Modelagem NLP
+transformers==4.38.2
+torch==2.2.1
+datasets==2.17.1
+accelerate==0.27.2
+scikit-learn==1.4.1.post1
+
+# Visualizacao
+matplotlib==3.8.3
+seaborn==0.13.2
+plotly==5.18.0
+wordcloud==1.9.3
+
+# Utilitarios
+python-dotenv==1.0.1
+tqdm==4.66.2
+loguru==0.7.2
